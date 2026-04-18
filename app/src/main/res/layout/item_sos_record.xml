@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20dp"
+    android:background="@drawable/bg_card"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="20dp">
+
+    <!-- 左侧：状态图标 - 正方形蓝色背景 -->
+    <FrameLayout
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:background="@drawable/bg_avatar_primary">
+
+        <TextView
+            android:id="@+id/tv_avatar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="SOS"
+            android:textColor="@color/primary_blue_light"
+            android:textSize="32sp"
+            android:textStyle="bold"/>
+    </FrameLayout>
+
+    <!-- 中间：时间和状态信息 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- 日期：强制单行 -->
+        <TextView
+            android:id="@+id/tv_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="03月29日"
+            android:textColor="@color/text_dark"
+            android:textSize="34sp"
+            android:textStyle="bold"/>
+
+        <!-- 时间：强制单行 -->
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="21:20:32"
+            android:textColor="@color/text_hint"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
+
+        <!-- 状态 -->
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:singleLine="true"
+            android:text="已发送"
+            android:textColor="@color/primary_blue"
+            android:textSize="26sp"/>
+    </LinearLayout>
+
+    <!-- 右侧：详情按钮 - 竖向排列 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_detail"
+            android:layout_width="70dp"
+            android:layout_height="90dp"
+            android:background="@drawable/bg_pill"
+            android:gravity="center"
+            android:text="详\n情"
+            android:lineSpacingExtra="4dp"
+            android:textColor="@color/text_hint"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+</LinearLayout>

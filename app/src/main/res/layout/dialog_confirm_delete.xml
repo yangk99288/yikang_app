@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="36dp">
+
+    <!-- 标题 - 加大 -->
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="确认删除"
+        android:textSize="40sp"
+        android:textColor="@color/text_dark"
+        android:textStyle="bold"/>
+
+    <!-- 内容 - 加大 -->
+    <TextView
+        android:id="@+id/tv_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="确定要删除吗？"
+        android:textSize="32sp"
+        android:textColor="@color/text_hint"
+        android:lineSpacingMultiplier="1.3"/>
+
+    <!-- 按钮区 - 加大 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="44dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_weight="1"
+            android:layout_marginRight="18dp"
+            android:background="@drawable/btn_outline_blue"
+            android:text="取消"
+            android:textColor="@color/primary_blue"
+            android:textSize="32sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btn_confirm"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_fill_red"
+            android:text="删除"
+            android:textColor="@color/bg_white"
+            android:textSize="32sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+</LinearLayout>

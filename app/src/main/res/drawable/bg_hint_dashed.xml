@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 浅橙色背景 -->
+    <solid android:color="#0FF5A623"/>
+    <!-- 橙色虚线边框 -->
+    <stroke
+        android:width="1dp"
+        android:color="#59F5A623"
+        android:dashWidth="6dp"
+        android:dashGap="6dp"/>
+    <corners android:radius="@dimen/radius_card"/>
+</shape>

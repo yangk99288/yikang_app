@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA">
+
+    <!-- ✅ 统一顶部栏（64dp） -->
+    <include layout="@layout/view_topbar"/>
+
+    <!-- 内容区域：放 4 个 Fragment -->
+    <FrameLayout
+        android:id="@+id/home_fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- ✅ 底部导航：自定义 LinearLayout（和 UI 图一致） -->
+    <include layout="@layout/view_bottom_nav"/>
+
+</LinearLayout>

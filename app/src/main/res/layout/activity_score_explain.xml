@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA">
+
+    <include layout="@layout/view_topbar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- ========== 评分规则卡片 ========== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_gradient_orange"
+                android:orientation="vertical"
+                android:padding="28dp"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💗 评分规则"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="满分 100 分，最低 40 分。根据 12 项老年健康指标综合评估，异常指标按风险程度扣分。"
+                    android:textSize="24sp"
+                    android:textColor="#FFFFFF"
+                    android:lineSpacingMultiplier="1.6"/>
+            </LinearLayout>
+
+            <!-- ========== 打分细则 ========== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📊 打分细则"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#333"
+                android:background="@drawable/bg_section_header"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_metric_card"
+                android:orientation="vertical"
+                android:paddingStart="28dp"
+                android:paddingTop="24dp"
+                android:paddingEnd="24dp"
+                android:paddingBottom="24dp"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="25sp"
+                    android:textColor="#333"
+                    android:lineSpacingMultiplier="1.8"
+                    android:text="【单项扣分】\n• 高危异常（红色）：扣 12-15 分\n  如：血压≥160/100、血糖≥7.0、血氧&lt;90\n\n• 中危异常（橙色）：扣 6-10 分\n  如：血压 150-159、血糖 6.1-6.9、骨密度 T&lt;-2.5\n\n• 轻度异常（黄色）：扣 3-6 分\n  如：体重偏轻/偏重、步数不足、睡眠&lt;5小时\n\n【多项异常】\n• 4项及以上异常：总分按 90% 折算\n  （避免单项累积过度扣分）\n\n【保底机制】\n• 无论多少异常，最低 40 分\n  （避免 0 分造成心理压力）"/>
+
+            </LinearLayout>
+
+            <!-- ========== 分数等级 ========== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎯 分数等级"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#333"
+                android:background="@drawable/bg_section_header"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_metric_card"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="● 90-100 分 优秀"
+                    android:textSize="26sp"
+                    android:textColor="#27AE60"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="● 80-89 分 良好"
+                    android:textSize="26sp"
+                    android:textColor="#27AE60"
+                    android:layout_marginBottom="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="● 65-79 分 一般"
+                    android:textSize="26sp"
+                    android:textColor="#F39C12"
+                    android:layout_marginBottom="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="● 50-64 分 需关注"
+                    android:textSize="26sp"
+                    android:textColor="#E74C3C"
+                    android:layout_marginBottom="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="● 40-49 分 需重视"
+                    android:textSize="26sp"
+                    android:textColor="#C0392B"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- ========== 老年指标参考范围 ========== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👴 老年指标参考范围"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#333"
+                android:background="@drawable/bg_section_header"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- 血压 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_metric_card"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="12dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🩸 血压 (mmHg)"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#333"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="24sp"
+                    android:textColor="#555"
+                    android:lineSpacingMultiplier="1.6"
+                    android:text="理想：&lt;140/90\n可接受：&lt;150/90（高龄老人）\n偏高：150-159/90-99\n过高：≥160/100"/>
+            </LinearLayout>
+
+            <!-- 血糖 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_metric_card"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="12dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="💉 血糖 (mmol/L)"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#333"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="24sp"
+                    android:textColor="#555"
+                    android:lineSpacingMultiplier="1.6"
+                    android:text="空腹正常：3.9-6.1\n空腹偏高：6.1-6.9\n空腹过高：≥7.0\n餐后2小时：&lt;10.0（老年放宽）"/>
+            </LinearLayout>
+
+            <!-- 血脂 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_metric_card"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="12dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🧪 血脂 (mmol/L)"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#333"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="24sp"
+                    android:textColor="#555"
+                    android:lineSpacingMultiplier="1.6"
+                    android:text="低密度脂蛋白：&lt;3.4\n甘油三酯：&lt;2.3\n总胆固醇：&lt;5.2"/>
+            </LinearLayout>
+
+            <!-- 骨密度 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_metric_card"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="12dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🦴 骨密度 (T值)"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#333"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="24sp"
+                    android:textColor="#555"
+                    android:lineSpacingMultiplier="1.6"
+                    android:text="正常：&gt;-1.0\n骨量减少：-1.0 至 -2.5\n骨质疏松：≤-2.5\n（老年人普遍偏低，需防跌倒）"/>
+            </LinearLayout>
+
+            <!-- 血氧 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_metric_card"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="12dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🫁 血氧饱和度 (%)"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#333"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="24sp"
+                    android:textColor="#555"
+                    android:lineSpacingMultiplier="1.6"
+                    android:text="正常：≥95\n偏低：90-94\n危险：&lt;90\n（老年人基础病多，需特别关注）"/>
+            </LinearLayout>
+
+            <!-- 其他指标汇总 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_metric_card"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="20dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📋 其他指标"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#333"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="24sp"
+                    android:textColor="#555"
+                    android:lineSpacingMultiplier="1.6"
+                    android:text="心率：50-100次/分\n体重：BMI 20-27（约50-75kg）\n尿酸：&lt;420μmol/L\n血红蛋白：≥110g/L\n睡眠：6-8小时\n步数：3000-8000步/天"/>
+            </LinearLayout>
+
+            <!-- 温馨提示 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_hint_dashed"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:layout_marginBottom="20dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💡 温馨提示"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#E67E22"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="以上标准为老年群体参考值（65岁以上），较年轻人有所放宽。个人情况差异大，具体请遵医嘱。"
+                    android:textSize="24sp"
+                    android:textColor="#666"
+                    android:lineSpacingMultiplier="1.6"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

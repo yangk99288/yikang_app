@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 文字：老年友好超大字体 -->
+    <dimen name="text_title">32sp</dimen>   <!-- 页面标题 -->
+    <dimen name="text_large">28sp</dimen>   <!-- 大标题 -->
+    <dimen name="text_normal">24sp</dimen>  <!-- 正文 -->
+    <dimen name="text_small">20sp</dimen>   <!-- 小字 -->
+
+    <!-- 页面 padding -->
+    <dimen name="page_padding">20dp</dimen>
+
+    <!-- 按钮/输入框：加大 -->
+    <dimen name="btn_height">88dp</dimen>
+    <dimen name="input_height">80dp</dimen>
+
+    <!-- 常用间距 -->
+    <dimen name="item_margin">16dp</dimen>
+    <dimen name="appbar_height">80dp</dimen>
+    <dimen name="icon_btn_size">64dp</dimen>
+
+    <dimen name="bottom_nav_height">100dp</dimen>
+
+    <dimen name="radius_card">16dp</dimen>
+    <dimen name="radius_small">14dp</dimen>
+
+</resources>

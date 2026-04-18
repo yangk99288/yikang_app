@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/page_padding"
+        android:gravity="center_horizontal">
+
+        <!-- SOS 大圆按钮区域 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp">
+
+            <!-- SOS 大圆按钮 -->
+            <FrameLayout
+                android:id="@+id/btn_sos_circle"
+                android:layout_width="240dp"
+                android:layout_height="240dp"
+                android:background="@drawable/bg_sos_circle"
+                android:clickable="true"
+                android:focusable="true"
+                android:elevation="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="SOS"
+                        android:textColor="@color/bg_white"
+                        android:textSize="56sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="长按 2 秒求助"
+                        android:textColor="@color/bg_white"
+                        android:textSize="24sp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!-- 说明卡 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+
+                <!-- 标题 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="20dp"
+                    android:text="求助说明"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"/>
+
+                <!-- 内容区域 -->
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:paddingHorizontal="20dp"
+                    android:paddingBottom="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="将通知：联系人（电话 + 短信）"
+                            android:textSize="26sp"
+                            android:textColor="@color/text_hint"
+                            android:textStyle="bold"
+                            android:lineSpacingMultiplier="1.4"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="将记录：后台事件编号 + 时间 + 位置"
+                            android:textSize="26sp"
+                            android:textColor="@color/text_hint"
+                            android:textStyle="bold"
+                            android:lineSpacingMultiplier="1.4"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="提示：确认后 20 秒内可取消"
+                            android:textSize="26sp"
+                            android:textColor="@color/text_hint"
+                            android:textStyle="bold"
+                            android:lineSpacingMultiplier="1.4"/>
+                    </LinearLayout>
+                </ScrollView>
+            </LinearLayout>
+
+            <!-- 底部双按钮 - 固定120dp等高，缩小字号24sp确保完整显示，最深红色 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="90dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="20dp"
+                android:orientation="horizontal">
+
+                <!-- 测试求助 - 最深红色描边 -->
+                <Button
+                    android:id="@+id/btn_test_sos"
+                    android:layout_width="0dp"
+                    android:layout_height="90dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="12dp"
+                    android:text="测试求助"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#E74C3C"
+                    android:background="@drawable/btn_dark_red_stroke"
+                    android:singleLine="true"/>
+
+                <!-- 求助记录 - 最深红色实心 -->
+                <Button
+                    android:id="@+id/btn_sos_records"
+                    android:layout_width="0dp"
+                    android:layout_height="90dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:text="求助记录"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/bg_white"
+                    android:background="@drawable/btn_fill_red"
+                    android:singleLine="true"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

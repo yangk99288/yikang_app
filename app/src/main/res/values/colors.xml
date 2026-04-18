@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 原有颜色保持不变 -->
+    <color name="primary_orange">#F5A623</color>
+    <color name="primary_orange_dark">#E85D04</color>
+    <color name="primary_orange_light">#FFB74D</color>
+    <color name="accent_cyan">#4ECDC4</color>
+    <color name="sos_red">#E74C3C</color>
+    <color name="health_green">#2ECC71</color>
+    <color name="bg_white">#FFFFFF</color>
+    <color name="surface">#FFFDF8</color>
+    <color name="text_dark">#1A1A1A</color>
+    <color name="text_hint">#6B7280</color>
+    <color name="divider">#E8D5B7</color>
+
+    <!-- 新增健康状态颜色 -->
+    <color name="health_normal">#2ECC71</color>      <!-- 正常绿色 -->
+    <color name="health_warning">#F39C12</color>     <!-- 警告橙色 -->
+    <color name="health_danger">#E74C3C</color>      <!-- 危险红色 -->
+    <color name="health_info">#3498DB</color>          <!-- 信息蓝色 -->
+
+    <!-- 兼容旧代码 -->
+    <color name="primary_blue">@color/primary_orange</color>
+    <color name="primary_blue_light">@color/primary_orange</color>
+    <color name="contact_orange">@color/primary_orange</color>
+</resources>

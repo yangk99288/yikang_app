@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/surface">
+
+    <include layout="@layout/view_topbar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 双输入（血压） -->
+            <LinearLayout
+                android:id="@+id/layout_double_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tv_label1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="第一项"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/et_value1"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="请输入"
+                    android:textColorHint="#BBBBBB"
+                    android:textSize="48sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"
+                    android:inputType="number"
+                    android:paddingHorizontal="24dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="24dp"/>
+
+                <TextView
+                    android:id="@+id/tv_label2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="第二项"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/et_value2"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="请输入"
+                    android:textColorHint="#BBBBBB"
+                    android:textSize="48sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"
+                    android:inputType="number"
+                    android:paddingHorizontal="24dp"
+                    android:layout_marginTop="12dp"/>
+            </LinearLayout>
+
+            <!-- 单输入 -->
+            <FrameLayout
+                android:id="@+id/layout_single_input"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:background="@drawable/bg_input"
+                android:paddingHorizontal="24dp"
+                android:visibility="gone">
+
+                <!-- ✅ 加 id，整体隐藏 -->
+                <LinearLayout
+                    android:id="@+id/layout_hint_single"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="如："
+                        android:textSize="20sp"
+                        android:textColor="#BBBBBB"/>
+
+                    <TextView
+                        android:id="@+id/tv_hint_number"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="120"
+                        android:textSize="40sp"
+                        android:textColor="#BBBBBB"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/tv_hint_unit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=" mmHg"
+                        android:textSize="20sp"
+                        android:textColor="#BBBBBB"/>
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/et_single_value"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:textSize="48sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"
+                    android:inputType="numberDecimal"/>
+            </FrameLayout>
+
+            <!-- 备注 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="备注（可选）"
+                android:textSize="28sp"
+                android:textColor="@color/text_dark"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/et_note"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:background="@drawable/bg_input"
+                android:padding="20dp"
+                android:hint="可填写补充说明"
+                android:textColorHint="#BBBBBB"
+                android:textSize="28sp"
+                android:textColor="@color/text_dark"
+                android:gravity="top"/>
+
+            <Button
+                android:id="@+id/btn_save"
+                android:layout_width="match_parent"
+                android:layout_height="88dp"
+                android:layout_marginTop="32dp"
+                android:text="保存记录"
+                android:textSize="32sp"
+                android:textColor="@color/bg_white"
+                android:textStyle="bold"
+                android:background="@drawable/btn_fill_blue"/>
+
+            <Button
+                android:id="@+id/btn_cancel"
+                android:layout_width="match_parent"
+                android:layout_height="88dp"
+                android:layout_marginTop="16dp"
+                android:text="取消"
+                android:textSize="32sp"
+                android:textColor="@color/text_hint"
+                android:textStyle="bold"
+                android:background="@drawable/btn_outline_blue"/>
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

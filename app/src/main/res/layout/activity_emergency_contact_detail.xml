@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/surface">
+
+    <!-- 标题栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/btn_back"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:gravity="center"
+            android:text="←"
+            android:textSize="40sp"
+            android:textColor="@color/text_dark"
+            android:background="@drawable/bg_icon_btn"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- 标题居中 + 单行 -->
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="联系人详情"
+            android:textColor="@color/text_dark"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:ellipsize="end"/>
+
+        <View
+            android:layout_width="64dp"
+            android:layout_height="64dp"/>
+    </LinearLayout>
+
+    <!-- 信息卡片 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:background="@drawable/bg_card"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <!-- 姓名 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="姓名"
+            android:textSize="24sp"
+            android:textColor="@color/text_hint"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="老李"
+            android:textSize="44sp"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- 电话 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="电话"
+            android:textSize="24sp"
+            android:textColor="@color/text_hint"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tv_phone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12121212121"
+            android:textSize="40sp"
+            android:textColor="@color/primary_blue"
+            android:textStyle="bold"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- 关系 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="关系"
+            android:textSize="24sp"
+            android:textColor="@color/text_hint"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tv_relation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="邻居"
+            android:textSize="36sp"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <!-- 按钮区 - 修复换行问题 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="20dp"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btn_call"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/btn_fill_blue"
+            android:text="📞拨打"
+            android:textColor="@color/bg_white"
+            android:textSize="28sp"
+        android:textStyle="bold"
+        android:singleLine="true"
+        android:ellipsize="end"/>
+
+        <Button
+            android:id="@+id/btn_edit"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_outline_blue"
+            android:text="✏️编辑"
+            android:textColor="@color/primary_blue"
+            android:textSize="28sp"
+        android:textStyle="bold"
+        android:singleLine="true"
+        android:ellipsize="end"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_delete"
+        android:layout_width="match_parent"
+        android:layout_height="88dp"
+        android:layout_marginHorizontal="20dp"
+        android:background="@drawable/btn_fill_red"
+        android:text="🗑️删除联系人"
+        android:textColor="@color/bg_white"
+        android:textSize="28sp"
+    android:textStyle="bold"
+    android:singleLine="true"
+    android:ellipsize="end"/>
+
+</LinearLayout>

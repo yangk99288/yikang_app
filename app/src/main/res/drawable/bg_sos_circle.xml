@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 外圈（半透明白） -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#A6FFFFFF"/>
+        </shape>
+    </item>
+
+    <!-- 内圈渐变 -->
+    <item
+        android:insetLeft="10dp"
+        android:insetTop="10dp"
+        android:insetRight="10dp"
+        android:insetBottom="10dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="200dp"
+                android:centerX="0.3"
+                android:centerY="0.3"
+                android:startColor="#FFFF8A80"
+                android:endColor="@color/sos_red" />
+        </shape>
+    </item>
+
+</layer-list>

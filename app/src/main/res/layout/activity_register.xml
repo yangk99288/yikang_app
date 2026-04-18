@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 顶部栏 -->
+        <include layout="@layout/view_topbar"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page_padding">
+
+            <!-- 标题 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="新用户注册"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 姓名 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="您的姓名"
+                android:textSize="@dimen/text_normal"
+                android:textStyle="bold"
+                android:textColor="@color/text_hint"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/et_name"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:hint="请输入真实姓名"
+                android:inputType="textPersonName"
+                android:textSize="@dimen/text_normal"
+                android:background="@drawable/bg_input"
+                android:paddingLeft="14dp"
+                android:paddingRight="14dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- 手机号 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="手机号码"
+                android:textSize="@dimen/text_normal"
+                android:textStyle="bold"
+                android:textColor="@color/text_hint"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/et_phone"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:hint="请输入11位手机号"
+                android:inputType="phone"
+                android:maxLength="11"
+                android:textSize="@dimen/text_normal"
+                android:background="@drawable/bg_input"
+                android:paddingLeft="14dp"
+                android:paddingRight="14dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- 密码 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="设置密码"
+                android:textSize="@dimen/text_normal"
+                android:textStyle="bold"
+                android:textColor="@color/text_hint"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/et_password"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:hint="请设置6位以上密码"
+                android:inputType="textPassword"
+                android:textSize="@dimen/text_normal"
+                android:background="@drawable/bg_input"
+                android:paddingLeft="14dp"
+                android:paddingRight="14dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- 年龄 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="您的年龄"
+                android:textSize="@dimen/text_normal"
+                android:textStyle="bold"
+                android:textColor="@color/text_hint"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/et_age"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:hint="请输入年龄"
+                android:inputType="number"
+                android:textSize="@dimen/text_normal"
+                android:background="@drawable/bg_input"
+                android:paddingLeft="14dp"
+                android:paddingRight="14dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- 性别 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="性别"
+                android:textSize="@dimen/text_normal"
+                android:textStyle="bold"
+                android:textColor="@color/text_hint"
+                android:layout_marginBottom="6dp"/>
+
+            <RadioGroup
+                android:id="@+id/rg_gender"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="24dp">
+
+                <RadioButton
+                    android:id="@+id/rb_male"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="男"
+                    android:textSize="@dimen/text_normal"
+                    android:checked="true"
+                    android:layout_marginEnd="30dp"/>
+
+                <RadioButton
+                    android:id="@+id/rb_female"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="女"
+                    android:textSize="@dimen/text_normal"/>
+            </RadioGroup>
+
+            <!-- 注册按钮 -->
+            <Button
+                android:id="@+id/btn_submit_register"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/btn_height"
+                android:text="立即注册"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/bg_white"
+                android:background="@drawable/btn_fill_blue"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- 去登录 -->
+            <TextView
+                android:id="@+id/tv_go_login"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="已有账号？点这里登录"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/primary_blue"
+                android:layout_gravity="center"
+                android:padding="10dp"/>
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

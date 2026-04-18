@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 青色按钮，用于健康记录等医疗相关 -->
+    <solid android:color="@color/accent_cyan"/>
+    <corners android:radius="16dp"/>
+</shape>

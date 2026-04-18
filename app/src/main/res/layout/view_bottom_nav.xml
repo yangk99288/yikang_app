@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottom_nav"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_bottom_nav"
+    android:paddingLeft="8dp"
+    android:paddingRight="8dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="10dp">
+
+    <!-- 联系人：浅蓝色 0xFF5DADE2 -->
+    <LinearLayout
+        android:id="@+id/nav_contact"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_nav_item_normal"
+        android:padding="6dp">
+
+        <ImageView
+            android:id="@+id/iv_contact_icon"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@drawable/ic_contact"
+            app:tint="#5DADE2"/>
+
+        <TextView
+            android:id="@+id/tv_contact"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="联系人"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"/>
+    </LinearLayout>
+
+    <!-- 健康：橙色 0xFFFFA500 -->
+    <LinearLayout
+        android:id="@+id/nav_health"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_nav_item_normal"
+        android:padding="6dp">
+
+        <ImageView
+            android:id="@+id/iv_health_icon"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@drawable/ic_heart"
+            app:tint="#FFA500"/>
+
+
+        <TextView
+            android:id="@+id/tv_health"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="健康"
+            android:textSize="22sp"
+            android:textColor="#1A1A1A"/>
+    </LinearLayout>
+
+    <!-- SOS -->
+    <LinearLayout
+        android:id="@+id/nav_sos"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_nav_item_normal"
+        android:padding="6dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🆘"
+            android:textSize="32sp"/>
+
+        <TextView
+            android:id="@+id/tv_sos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SOS"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E74C3C"/>
+    </LinearLayout>
+
+    <!-- 我的：青色 0xFF00CED1 -->
+    <LinearLayout
+        android:id="@+id/nav_mine"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_nav_item_normal"
+        android:padding="6dp">
+
+        <ImageView
+            android:id="@+id/iv_mine_icon"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@drawable/ic_mine"
+            app:tint="#00CED1"/>
+
+        <TextView
+            android:id="@+id/tv_mine"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="我的"
+            android:textSize="22sp"
+            android:textColor="#1A1A1A"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="20dp"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_list_item">
+
+    <!-- 序号 - 改橙色背景+白色字，对比强烈 -->
+    <TextView
+        android:id="@+id/tv_order"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:gravity="center"
+        android:text="1"
+        android:textSize="32sp"
+        android:textColor="@color/bg_white"
+        android:textStyle="bold"
+        android:background="@drawable/bg_order_number"/>
+
+    <!-- 信息区 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="12dp">
+
+        <!-- 姓名关系 -->
+        <TextView
+            android:id="@+id/tv_name_relation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="邻居·老李"
+            android:textSize="30sp"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:ellipsize="end"/>
+
+        <!-- 电话 -->
+        <TextView
+            android:id="@+id/tv_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="12121212121"
+            android:textSize="26sp"
+            android:textColor="@color/primary_orange"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"
+            android:singleLine="true"/>
+    </LinearLayout>
+
+    <!-- 拖拽图标 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="≡"
+        android:textSize="36sp"
+        android:textColor="@color/text_hint"
+        android:padding="8dp"/>
+
+</LinearLayout>

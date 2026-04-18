@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="28dp"
+    android:layout_marginBottom="20dp">
+
+    <!-- 指标名称和状态 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_indicator_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="指标名称"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#333"/>
+
+        <TextView
+            android:id="@+id/tv_indicator_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="正常"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            android:background="@drawable/bg_status_normal"/>
+    </LinearLayout>
+
+    <!-- 数值 -->
+    <TextView
+        android:id="@+id/tv_indicator_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="120/80 mmHg"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"/>
+
+    <!-- 展开/收起按钮 -->
+    <TextView
+        android:id="@+id/btn_expand"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_marginTop="20dp"
+        android:text="点击查看详细建议 ▼"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:gravity="center"
+        android:background="@drawable/bg_expand_btn"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <!-- 详细建议（默认折叠） -->
+    <LinearLayout
+        android:id="@+id/layout_details"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <!-- 可能原因 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="🔍 可能原因"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#333"/>
+
+        <TextView
+            android:id="@+id/tv_cause"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text=""
+            android:textSize="26sp"
+            android:textColor="#555"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <!-- 健康风险 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="⚠️ 健康风险"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#C62828"/>
+
+        <TextView
+            android:id="@+id/tv_risk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text=""
+            android:textSize="26sp"
+            android:textColor="#C62828"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <!-- 饮食建议 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="🍽️ 饮食建议"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+
+        <TextView
+            android:id="@+id/tv_diet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text=""
+            android:textSize="26sp"
+            android:textColor="#2E7D32"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <!-- 运动建议 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="🏃 运动建议"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"/>
+
+        <TextView
+            android:id="@+id/tv_exercise"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text=""
+            android:textSize="26sp"
+            android:textColor="#1565C0"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <!-- 就医建议 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="🏥 就医建议"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#E65100"/>
+
+        <TextView
+            android:id="@+id/tv_medical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text=""
+            android:textSize="26sp"
+            android:textColor="#E65100"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <!-- 收起按钮 -->
+        <TextView
+            android:id="@+id/btn_collapse"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:text="点击收起 ▲"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#666"
+            android:gravity="center"
+            android:background="@drawable/bg_collapse_btn"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+</LinearLayout>

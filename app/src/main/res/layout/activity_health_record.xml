@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/surface">
+
+    <!-- 顶部标题栏 -->
+    <include layout="@layout/view_topbar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- ========== 收缩压（血压时显示）========== -->
+            <LinearLayout
+                android:id="@+id/layout_bp_sys"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="收缩压（高压）"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp"/>
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:background="@drawable/bg_input"
+                    android:paddingLeft="24dp"
+                    android:paddingRight="24dp"
+                    android:layout_marginBottom="24dp">
+
+                    <!-- ✅ 提示文字容器：添加 id -->
+                    <LinearLayout
+                        android:id="@+id/layout_hint_sys"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="如："
+                            android:textSize="20sp"
+                            android:textColor="@color/text_hint"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="120"
+                            android:textSize="40sp"
+                            android:textColor="@color/text_hint"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text=" 毫米汞柱"
+                            android:textSize="18sp"
+                            android:textColor="@color/text_hint"/>
+                    </LinearLayout>
+
+                    <EditText
+                        android:id="@+id/et_systolic"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@null"
+                        android:textSize="48sp"
+                        android:textColor="@color/text_dark"
+                        android:textStyle="bold"
+                        android:inputType="number"
+                        android:maxLength="3"/>
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- ========== 舒张压（血压时显示）========== -->
+            <LinearLayout
+                android:id="@+id/layout_bp_dia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="舒张压（低压）"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp"/>
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:background="@drawable/bg_input"
+                    android:paddingLeft="24dp"
+                    android:paddingRight="24dp"
+                    android:layout_marginBottom="24dp">
+
+                    <!-- ✅ 提示文字容器：添加 id -->
+                    <LinearLayout
+                        android:id="@+id/layout_hint_dia"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="如："
+                            android:textSize="20sp"
+                            android:textColor="@color/text_hint"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="80"
+                            android:textSize="40sp"
+                            android:textColor="@color/text_hint"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text=" 毫米汞柱"
+                            android:textSize="18sp"
+                            android:textColor="@color/text_hint"/>
+                    </LinearLayout>
+
+                    <EditText
+                        android:id="@+id/et_diastolic"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@null"
+                        android:textSize="48sp"
+                        android:textColor="@color/text_dark"
+                        android:textStyle="bold"
+                        android:inputType="number"
+                        android:maxLength="3"/>
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- ========== 单一数值输入（血糖/心率/体重）========== -->
+            <FrameLayout
+                android:id="@+id/layout_single_input"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:background="@drawable/bg_input"
+                android:paddingLeft="24dp"
+                android:paddingRight="24dp"
+                android:layout_marginBottom="24dp"
+                android:visibility="gone">
+
+                <!-- ✅ 提示文字容器：添加 id -->
+                <LinearLayout
+                    android:id="@+id/layout_hint_single"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="如："
+                        android:textSize="20sp"
+                        android:textColor="@color/text_hint"/>
+
+                    <TextView
+                        android:id="@+id/tv_hint_number"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="6.5"
+                        android:textSize="40sp"
+                        android:textColor="@color/text_hint"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/tv_hint_unit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=" 毫摩尔每升"
+                        android:textSize="18sp"
+                        android:textColor="@color/text_hint"/>
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/et_value"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:textSize="48sp"
+                    android:textColor="@color/text_dark"
+                    android:textStyle="bold"
+                    android:inputType="numberDecimal"/>
+            </FrameLayout>
+
+            <!-- ========== 备注 ========== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="备注（可选）"
+                android:textSize="28sp"
+                android:textColor="@color/text_dark"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/et_note"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:background="@drawable/bg_input"
+                android:padding="20dp"
+                android:hint="可填写补充说明"
+                android:textSize="28sp"
+                android:textColor="@color/text_dark"
+                android:textColorHint="@color/text_hint"
+                android:gravity="top"/>
+
+            <!-- 保存按钮 -->
+            <Button
+                android:id="@+id/btn_save"
+                android:layout_width="match_parent"
+                android:layout_height="88dp"
+                android:layout_marginTop="32dp"
+                android:text="保存记录"
+                android:textSize="32sp"
+                android:textColor="@color/bg_white"
+                android:textStyle="bold"
+                android:background="@drawable/btn_fill_primary"/>
+
+            <!-- 取消按钮 -->
+            <Button
+                android:id="@+id/btn_cancel"
+                android:layout_width="match_parent"
+                android:layout_height="88dp"
+                android:layout_marginTop="16dp"
+                android:text="取消"
+                android:textSize="32sp"
+                android:textColor="@color/text_hint"
+                android:textStyle="bold"
+                android:background="@drawable/btn_outline_blue"/>
+
+            <!-- 进度条 -->
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

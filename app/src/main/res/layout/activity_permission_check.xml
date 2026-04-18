@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/surface">
+
+    <!-- 顶栏 -->
+    <include layout="@layout/view_topbar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="权限状态"
+                    android:textStyle="bold"
+                    android:textSize="32sp"
+                    android:textColor="@color/text_dark"/>
+
+                <TextView
+                    android:id="@+id/tv_location_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="定位：检查中..."
+                    android:textSize="28sp"
+                    android:textColor="@color/text_hint"/>
+
+                <TextView
+                    android:id="@+id/tv_call_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="电话：检查中..."
+                    android:textSize="28sp"
+                    android:textColor="@color/text_hint"/>
+
+                <TextView
+                    android:id="@+id/tv_sms_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="短信：检查中..."
+                    android:textSize="28sp"
+                    android:textColor="@color/text_hint"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_request_all"
+                android:layout_width="match_parent"
+                android:layout_height="88dp"
+                android:layout_marginTop="24dp"
+                android:text="一键授权"
+                android:textStyle="bold"
+                android:textSize="28sp"
+                android:textColor="@color/bg_white"
+                android:background="@drawable/btn_fill_blue"
+                android:backgroundTint="@null"/>
+
+            <Button
+                android:id="@+id/btn_open_settings"
+                android:layout_width="match_parent"
+                android:layout_height="88dp"
+                android:layout_marginTop="16dp"
+                android:text="去系统设置开启"
+                android:textStyle="bold"
+                android:textSize="28sp"
+                android:textColor="@color/primary_blue"
+                android:background="@drawable/btn_outline_blue"
+                android:backgroundTint="@null"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

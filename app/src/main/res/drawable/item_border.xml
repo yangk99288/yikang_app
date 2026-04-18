@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#FFFFFF" /> <!-- 背景色：白色 -->
+    <stroke android:width="1dp" android:color="#DDDDDD" /> <!-- 边框：浅灰色 -->
+    <corners android:radius="8dp" /> <!-- 圆角 -->
+</shape>
